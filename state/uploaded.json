@@ -14,6 +14,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-26T13:20:00.609477+00:00"
+    },
+    "10kKCumnxK_eWdetkOwSd18PfxXQIFyRS": {
+      "name": "Life_Gave_You_A_Second_Chance_And_This_Time_You_Took_It_FullyAnimated.mp4",
+      "yt_id": "tA7ZUnZtQbU",
+      "yt_url": "https://youtu.be/tA7ZUnZtQbU",
+      "title": "From rock bottom to the top... #Shorts",
+      "topic": "Life Journey",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#motivation",
+        "#success"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-27T00:38:31.353878+00:00"
     }
   },
   "history": [
@@ -24,6 +39,14 @@
       "topic": "Garden Aesthetics",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-26T13:20:00.609477+00:00"
+    },
+    {
+      "drive_id": "10kKCumnxK_eWdetkOwSd18PfxXQIFyRS",
+      "yt_id": "tA7ZUnZtQbU",
+      "title": "From rock bottom to the top... #Shorts",
+      "topic": "Life Journey",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-27T00:38:31.353878+00:00"
     }
   ]
 }
