@@ -74,6 +74,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T13:04:25.148384+00:00"
+    },
+    "1VjVwwmHx1MASCs4KcgWyAGb0lQ15p-aj": {
+      "name": "One_Morning_You_Woke_Up_And_The_World_Felt_New_Again_FullyAnimated.mp4",
+      "yt_id": "j5sML-5Bt_g",
+      "yt_url": "https://youtu.be/j5sML-5Bt_g",
+      "title": "The memory that changed everything... #Shorts",
+      "topic": "Nostalgic Anime Story",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#animeart",
+        "#aesthetic"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T22:31:11.628099+00:00"
     }
   },
   "history": [
@@ -116,6 +131,14 @@
       "topic": "rainy day anime",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T13:04:25.148384+00:00"
+    },
+    {
+      "drive_id": "1VjVwwmHx1MASCs4KcgWyAGb0lQ15p-aj",
+      "yt_id": "j5sML-5Bt_g",
+      "title": "The memory that changed everything... #Shorts",
+      "topic": "Nostalgic Anime Story",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T22:31:11.628099+00:00"
     }
   ]
 }
