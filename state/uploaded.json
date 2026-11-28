@@ -44,6 +44,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-27T13:56:33.873886+00:00"
+    },
+    "1MXb09iF0mtJ_KeBt9KsJbB76JAgfEXWa": {
+      "name": "Your_Grandfather_Never_Said_Much_But_His_Hands_Said_Everything_FullyAnimated.mp4",
+      "yt_id": "VWmWL7znNwg",
+      "yt_url": "https://youtu.be/VWmWL7znNwg",
+      "title": "The story behind the empty chair... #Shorts",
+      "topic": "Family Nostalgia",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#digitalart",
+        "#family"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T00:04:50.524487+00:00"
     }
   },
   "history": [
@@ -70,6 +85,14 @@
       "topic": "Emotional Aesthetic",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-27T13:56:33.873886+00:00"
+    },
+    {
+      "drive_id": "1MXb09iF0mtJ_KeBt9KsJbB76JAgfEXWa",
+      "yt_id": "VWmWL7znNwg",
+      "title": "The story behind the empty chair... #Shorts",
+      "topic": "Family Nostalgia",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T00:04:50.524487+00:00"
     }
   ]
 }
