@@ -59,6 +59,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T00:04:50.524487+00:00"
+    },
+    "1ZoGSjmVXfW8HtJU9vuTwMnFYXHbPhh9A": {
+      "name": "Some_Nights_The_Rain_Sounded_Like_Someone_Calling_Your_Name_FullyAnimated.mp4",
+      "yt_id": "PX5GgNRu5JY",
+      "yt_url": "https://youtu.be/PX5GgNRu5JY",
+      "title": "The most peaceful rainy day moments... #Shorts",
+      "topic": "rainy day anime",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#rainyday",
+        "#anime"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-28T13:04:25.148384+00:00"
     }
   },
   "history": [
@@ -93,6 +108,14 @@
       "topic": "Family Nostalgia",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T00:04:50.524487+00:00"
+    },
+    {
+      "drive_id": "1ZoGSjmVXfW8HtJU9vuTwMnFYXHbPhh9A",
+      "yt_id": "PX5GgNRu5JY",
+      "title": "The most peaceful rainy day moments... #Shorts",
+      "topic": "rainy day anime",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-28T13:04:25.148384+00:00"
     }
   ]
 }
