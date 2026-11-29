@@ -89,6 +89,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-11-28T22:31:11.628099+00:00"
+    },
+    "1VryH8qAn8Fqh2x42QFWyR4AKKqUXpGfc": {
+      "name": "One_Day_Your_Little_Daughter_Grew_Up_And_You_Missed_Her_Childhood_FullyAnimated.mp4",
+      "yt_id": "E__4q5VeBkA",
+      "yt_url": "https://youtu.be/E__4q5VeBkA",
+      "title": "The story behind these beautiful moments... #Shorts",
+      "topic": "Illustrated Storytelling",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#illustration",
+        "#art"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-11-29T13:27:44.976664+00:00"
     }
   },
   "history": [
@@ -139,6 +154,14 @@
       "topic": "Nostalgic Anime Story",
       "drive_removal": "unlinked",
       "timestamp": "2026-11-28T22:31:11.628099+00:00"
+    },
+    {
+      "drive_id": "1VryH8qAn8Fqh2x42QFWyR4AKKqUXpGfc",
+      "yt_id": "E__4q5VeBkA",
+      "title": "The story behind these beautiful moments... #Shorts",
+      "topic": "Illustrated Storytelling",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-11-29T13:27:44.976664+00:00"
     }
   ]
 }
