@@ -149,6 +149,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-01T06:56:57.479194+00:00"
+    },
+    "1VnTlUms5EL478SLSanlVopB-WiDpg1mL": {
+      "name": "You_Left_Home_To_Find_Yourself_And_Found_Home_Inside_You_FullyAnimated.mp4",
+      "yt_id": "-fDCvscYJMM",
+      "yt_url": "https://youtu.be/-fDCvscYJMM",
+      "title": "The road that changes everything... #Shorts",
+      "topic": "Emotional animation",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#emotional",
+        "#animation"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-02T08:09:48.102750+00:00"
     }
   },
   "history": [
@@ -231,6 +246,14 @@
       "topic": "anime storytime",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-01T06:56:57.479194+00:00"
+    },
+    {
+      "drive_id": "1VnTlUms5EL478SLSanlVopB-WiDpg1mL",
+      "yt_id": "-fDCvscYJMM",
+      "title": "The road that changes everything... #Shorts",
+      "topic": "Emotional animation",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-02T08:09:48.102750+00:00"
     }
   ]
 }
