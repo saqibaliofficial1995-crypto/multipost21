@@ -164,6 +164,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-02T08:09:48.102750+00:00"
+    },
+    "14mB3b_GqxRkh37iZIN95gf6FiOuJ38zl": {
+      "name": "Growing_Old_Was_Not_Losing_Life_It_Was_Finally_Understanding_It_FullyAnimated.mp4",
+      "yt_id": "tADT25sWWhs",
+      "yt_url": "https://youtu.be/tADT25sWWhs",
+      "title": "The most touching story of a lifetime... #Shorts",
+      "topic": "Emotional storytelling",
+      "tags_count": 14,
+      "hashtags": [
+        "#shorts",
+        "#emotional",
+        "#love"
+      ],
+      "drive_removal": "unlinked",
+      "uploaded_at": "2026-12-03T12:41:00.402368+00:00"
     }
   },
   "history": [
@@ -254,6 +269,14 @@
       "topic": "Emotional animation",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-02T08:09:48.102750+00:00"
+    },
+    {
+      "drive_id": "14mB3b_GqxRkh37iZIN95gf6FiOuJ38zl",
+      "yt_id": "tADT25sWWhs",
+      "title": "The most touching story of a lifetime... #Shorts",
+      "topic": "Emotional storytelling",
+      "drive_removal": "unlinked",
+      "timestamp": "2026-12-03T12:41:00.402368+00:00"
     }
   ]
 }
