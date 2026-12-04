@@ -179,6 +179,21 @@
       ],
       "drive_removal": "unlinked",
       "uploaded_at": "2026-12-03T12:41:00.402368+00:00"
+    },
+    "1NwLSSME5V-9nZ2j7JRkgikVUy-5uLW46": {
+      "name": "You_Left_Your_Village_But_Your_Village_Never_Left_You_FullyAnimated.mp4",
+      "yt_id": "IZl6uyZmZe4",
+      "yt_url": "https://youtu.be/IZl6uyZmZe4",
+      "title": "The old well holds a secret... #Shorts",
+      "topic": "Traditional village scenery",
+      "tags_count": 12,
+      "hashtags": [
+        "#shorts",
+        "#village",
+        "#anime"
+      ],
+      "drive_removal": "copied_to_done",
+      "uploaded_at": "2026-12-04T19:10:34.422326+00:00"
     }
   },
   "history": [
@@ -277,6 +292,14 @@
       "topic": "Emotional storytelling",
       "drive_removal": "unlinked",
       "timestamp": "2026-12-03T12:41:00.402368+00:00"
+    },
+    {
+      "drive_id": "1NwLSSME5V-9nZ2j7JRkgikVUy-5uLW46",
+      "yt_id": "IZl6uyZmZe4",
+      "title": "The old well holds a secret... #Shorts",
+      "topic": "Traditional village scenery",
+      "drive_removal": "copied_to_done",
+      "timestamp": "2026-12-04T19:10:34.422326+00:00"
     }
   ]
 }
