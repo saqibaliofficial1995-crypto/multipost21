@@ -23,6 +23,7 @@ from src.drive_client import (
     list_all_files_in_folder,
     download_drive_file,
     remove_uploaded_file,
+    move_uploaded_file_to_done,
 )
 from src.normalize import get_video_duration, normalize_video
 from src.llm_meta import generate_video_metadata
@@ -133,9 +134,9 @@ def main():
             yt_id = upload_video(yt_service, norm_path, meta, privacy_status, made_for_kids)
             print(f"[upload] Uploaded to YouTube with ID: {yt_id} (URL: https://youtu.be/{yt_id})")
 
-            # 5. Remove uploaded file from Drive inbox folder
-            remove_action = remove_uploaded_file(drive_service, file_id, folder_id)
-            print(f"[drive] Removed uploaded file {file_id} from Drive ({remove_action}).")
+            # 5. Move uploaded file to 'Youtube Done' subfolder
+            remove_action = move_uploaded_file_to_done(drive_service, file_id, folder_id)
+            print(f"[drive] Handled uploaded file {file_id} in Drive ({remove_action}).")
 
             # 6. Update state
             now_iso = datetime.datetime.now(datetime.timezone.utc).isoformat()

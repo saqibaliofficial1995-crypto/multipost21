@@ -104,3 +104,73 @@ def remove_uploaded_file(service, file_id, source_folder_id):
                 print(f"[drive] Warning: Could not remove shared file {file_id} from folder: {inner_err}")
                 raise
         raise
+
+
+def get_or_create_done_folder(service, source_folder_id, folder_name="Youtube Done"):
+    """
+    Finds or creates a 'Youtube Done' folder inside source_folder_id.
+    """
+    try:
+        q = f"'{source_folder_id}' in parents and mimeType = 'application/vnd.google-apps.folder' and trashed = false"
+        resp = service.files().list(
+            q=q,
+            supportsAllDrives=True,
+            includeItemsFromAllDrives=True,
+            fields="files(id, name)"
+        ).execute()
+        files = resp.get("files", [])
+        for f in files:
+            if f.get("name", "").strip().lower() == folder_name.lower():
+                return f["id"]
+
+        meta = {
+            "name": folder_name,
+            "mimeType": "application/vnd.google-apps.folder",
+            "parents": [source_folder_id]
+        }
+        created = service.files().create(
+            body=meta,
+            supportsAllDrives=True,
+            fields="id, name"
+        ).execute()
+        print(f"[drive] Created '{folder_name}' folder ({created['id']}) inside {source_folder_id}.")
+        return created["id"]
+    except Exception as e:
+        print(f"[drive] Warning searching/creating '{folder_name}' folder: {e}")
+        return None
+
+
+def move_uploaded_file_to_done(service, file_id, source_folder_id, done_folder_name="Youtube Done"):
+    """
+    Moves uploaded video into 'Youtube Done' subfolder.
+    If direct addParents/removeParents fails on a shared file (e.g. 403 cannotAddParent),
+    copies the file into 'Youtube Done' and unlinks from source_folder_id.
+    """
+    done_id = get_or_create_done_folder(service, source_folder_id, folder_name=done_folder_name)
+    if done_id:
+        try:
+            service.files().update(
+                fileId=file_id,
+                addParents=done_id,
+                removeParents=source_folder_id,
+                supportsAllDrives=True,
+                fields="id, parents"
+            ).execute()
+            print(f"[drive] Moved uploaded file {file_id} to '{done_folder_name}' folder.")
+            return "moved_to_done"
+        except Exception as e:
+            print(f"[drive] Direct move to '{done_folder_name}' failed ({e}), trying copy+unlink.")
+            try:
+                orig_meta = service.files().get(fileId=file_id, supportsAllDrives=True, fields="name").execute()
+                service.files().copy(
+                    fileId=file_id,
+                    body={"parents": [done_id], "name": orig_meta.get("name", file_id)},
+                    supportsAllDrives=True,
+                    fields="id"
+                ).execute()
+                remove_uploaded_file(service, file_id, source_folder_id)
+                print(f"[drive] Copied uploaded file {file_id} to '{done_folder_name}' and removed from inbox.")
+                return "copied_to_done"
+            except Exception as copy_err:
+                print(f"[drive] Copy to '{done_folder_name}' failed ({copy_err}), falling back to trash/unlink.")
+    return remove_uploaded_file(service, file_id, source_folder_id)
