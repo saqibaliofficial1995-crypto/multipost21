@@ -194,6 +194,21 @@
       ],
       "drive_removal": "copied_to_done",
       "uploaded_at": "2026-12-04T19:10:34.422326+00:00"
+    },
+    "1Gh1IuYFSDc34DpTFwXEamQulPb8t5bTf": {
+      "name": "The_Roof_That_Kept_The_Rain_Out_FullyAnimated.mp4",
+      "yt_id": "TT_zIS10A-8",
+      "yt_url": "https://youtu.be/TT_zIS10A-8",
+      "title": "The most peaceful rainy day ever... #Shorts",
+      "topic": "Cozy rainy day",
+      "tags_count": 15,
+      "hashtags": [
+        "#shorts",
+        "#cozy",
+        "#rainyday"
+      ],
+      "drive_removal": "copied_to_done",
+      "uploaded_at": "2026-12-09T18:00:06.324002+00:00"
     }
   },
   "history": [
@@ -300,6 +315,14 @@
       "topic": "Traditional village scenery",
       "drive_removal": "copied_to_done",
       "timestamp": "2026-12-04T19:10:34.422326+00:00"
+    },
+    {
+      "drive_id": "1Gh1IuYFSDc34DpTFwXEamQulPb8t5bTf",
+      "yt_id": "TT_zIS10A-8",
+      "title": "The most peaceful rainy day ever... #Shorts",
+      "topic": "Cozy rainy day",
+      "drive_removal": "copied_to_done",
+      "timestamp": "2026-12-09T18:00:06.324002+00:00"
     }
   ]
 }
