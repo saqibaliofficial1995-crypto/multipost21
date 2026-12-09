@@ -14,5 +14,30 @@
   "watermark": "@quietechoes",
   "original_audio_volume": 0.16,
   "voiceover_volume": 1.28,
-  "style": "Read aloud in a heartfelt, gentle yet vivid woman storyteller's voice with emotional depth and clear engaging pacing:"
+  "style": "Read aloud in a heartfelt, gentle yet vivid woman storyteller's voice with emotional depth and clear engaging pacing:",
+  "visual": {
+    "style_label": "Poetic Lavender Serif \u2022 Italic Storytelling (Lower)",
+    "caption_mode": "italic_story",
+    "font_name": "FreeSerif",
+    "font_size": 56,
+    "primary_color": "&H00FFF0FF&",
+    "highlight_color": "&H00FFAAEE&",
+    "outline_color": "&H001C081C&",
+    "bold": false,
+    "italic": true,
+    "border_style": 1,
+    "outline": 3,
+    "shadow": 4,
+    "alignment": 2,
+    "margin_v": 360,
+    "margin_lr": 95,
+    "text_case": "sentence",
+    "words_per_chunk": 5,
+    "max_chars": 34,
+    "watermark": "Quiet Echoes",
+    "wm_align": 9,
+    "wm_margin_v": 120,
+    "wm_margin_lr": 55,
+    "wm_size": 28
+  }
 }
