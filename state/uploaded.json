@@ -209,6 +209,21 @@
       ],
       "drive_removal": "copied_to_done",
       "uploaded_at": "2026-12-09T18:00:06.324002+00:00"
+    },
+    "1NXitmE3w2dFmHqVf78T-g-oSNgzbIYws": {
+      "name": "One_Day_School_Ended_And_You_Never_Went_Back_FullyAnimated.mp4",
+      "yt_id": "4qb-tq3Z3xU",
+      "yt_url": "https://youtu.be/4qb-tq3Z3xU",
+      "title": "The day everything changed forever... #Shorts",
+      "topic": "Nostalgic school memories",
+      "tags_count": 13,
+      "hashtags": [
+        "#shorts",
+        "#nostalgia",
+        "#anime"
+      ],
+      "drive_removal": "copied_to_done",
+      "uploaded_at": "2026-12-13T19:11:12.202882+00:00"
     }
   },
   "history": [
@@ -323,6 +338,14 @@
       "topic": "Cozy rainy day",
       "drive_removal": "copied_to_done",
       "timestamp": "2026-12-09T18:00:06.324002+00:00"
+    },
+    {
+      "drive_id": "1NXitmE3w2dFmHqVf78T-g-oSNgzbIYws",
+      "yt_id": "4qb-tq3Z3xU",
+      "title": "The day everything changed forever... #Shorts",
+      "topic": "Nostalgic school memories",
+      "drive_removal": "copied_to_done",
+      "timestamp": "2026-12-13T19:11:12.202882+00:00"
     }
   ]
 }
